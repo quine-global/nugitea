@@ -15,7 +15,7 @@
   "dependencies": {
     "nuxt": "^4.5.2",
     "vue": "^3.5.47",
-    "vue-router": "^5.3.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "prettier": "^3.9.9",
